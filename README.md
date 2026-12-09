@@ -28,9 +28,19 @@ I build AI systems that have to work outside a demo. My work covers agent workfl
 
 > Metrics above are sanitized outcomes from professional engagements. Client code, data, and confidential architecture are never published.
 
+## Larger R&D systems
+
+### [AI Workbench](https://github.com/abuzar18/ai-workbench) · [case study](https://abuzar18.github.io/projects/ai-workbench/)
+
+A voice and text assistant for Windows that drives local AI tools. Each request goes to the cheapest path that can handle it: rules with no model call, learned skills, one agent, or a planner, parallel specialists and a reviewer for large requests. Every task runs in its own process, and small local models are made dependable with JSON-schema outputs, per-task tool filtering and an eval suite. 11 agents, MCP connectors, 382 tests.
+
+### [Cinematic Studio](https://github.com/abuzar18/cinematic-studio) · [case study](https://abuzar18.github.io/projects/cinematic-studio/)
+
+The orchestration layer that turns an idea into a short film on an 8 GB GPU: an LLM writer with a four-provider fallback chain, renders that resume after a crash, and face-similarity checks that traced identity drift between shots to its causes instead of re-rolling. Standard-library Python, 209 tests.
+
 ## Open-source engineering references
 
-### [Llama Agentic RAG](https://github.com/abuzar18/llama-agentic-rag) (flagship)
+### [Llama Agentic RAG](https://github.com/abuzar18/llama-agentic-rag)
 
 Self-correcting, citation-grounded RAG on local Llama models (Ollama) built with LangGraph. Every retrieved chunk is graded for relevance, vague queries are rewritten, and a groundedness check turns unsupported answers into "I don't know". Ships with an LLM-as-judge evaluation harness (including unanswerable questions), a FastAPI service, an MCP server for Claude, Docker, and CI on Python 3.11 and 3.12.
 
@@ -46,13 +56,6 @@ A safety layer for business agents with explicit workflow state, risk policies, 
 
 A cloud deployment reference with release promotion gates, drift measurement, inference health checks, immutable artifacts, CloudFormation infrastructure, automated tests, and CI/CD.
 
-## Writing
-
-- [Building a RAG System That Says "I Don't Know": Self-Correcting RAG with Llama 3.1 and LangGraph](https://abuzar18.github.io/blog/self-correcting-rag-llama-langgraph/)
-- [From 126 Seconds to 4: The Unglamorous Fix Behind a 30x Speedup](https://abuzar18.github.io/blog/126-seconds-to-4-postgres-lambda-sqs/)
-
-Also on [DEV](https://dev.to/abuzar18), [Medium](https://medium.com/@abuzarzulfiqar18) and [Hashnode](https://abuzar18.hashnode.dev/). Detailed case studies: [abuzar18.github.io/projects](https://abuzar18.github.io/projects/).
-
 ## Selected systems portfolio
 
 These are sanitized summaries of commercial and applied research work. The public repositories above show the engineering patterns without exposing client code or data.
@@ -66,6 +69,7 @@ These are sanitized summaries of commercial and applied research work. The publi
 | **Conversational BI and analytics assistant** | Reduced recurring manual analysis by approximately **60%** | natural-language analytics, governed SQL/CSV tools, charts, FastAPI |
 | **Web-grounded executive intelligence** | Automated extraction and evidence-backed synthesis from unstructured sources | browser automation, structured extraction, orchestration, citation trails |
 | **ETL monitoring and executive dashboard** | Unified operational data quality, pipeline health, and decision reporting | ETL validation, anomaly monitoring, KPI modeling, visualization |
+| **[Marketplace repricing engine](https://abuzar18.github.io/projects/marketplace-repricing-engine/)** (own store) | Keeps a live store's listing prices competitive with second-by-second rival checks | explicit pricing rules, adaptive write spacing, concurrency-safe state, 176 tests |
 | **Edge Wi-Fi human-activity recognition** | Built a non-wearable activity-recognition research prototype | PyTorch, recurrent neural networks, signal processing, Raspberry Pi |
 
 ## Core stack
@@ -81,6 +85,7 @@ These are sanitized summaries of commercial and applied research work. The publi
 
 ## Recent writing
 
+- [Keeping 25 RAG Assistants Current: Sync Is the Part Nobody Demos](https://abuzar18.github.io/blog/keeping-rag-indexes-current/)
 - [Three Years of Shipping Production AI](https://abuzar18.github.io/blog/three-years-production-ai/)
 - [Five Ways an Unreviewed AI Architecture Breaks in Production](https://abuzar18.github.io/blog/ai-architecture-review-failure-modes/)
 - [Building a RAG System That Says "I Don't Know"](https://abuzar18.github.io/blog/self-correcting-rag-llama-langgraph/)
