@@ -62,12 +62,15 @@ These are sanitized summaries of commercial and applied research work. The publi
 
 | System | Business outcome | Architecture focus |
 |---|---|---|
-| **Agentic document and insurance-appeal engine** | Reduced complex drafting and review time by **60% to 70%** | graph workflows, human review, structured contracts, DOCX/PDF generation |
-| **High-throughput AWS data pipeline** | Reduced p50 processing latency from **126s to 4s** across **1.24M records** | Lambda, SQS, PostgreSQL, PgBouncer, indexing, failure recovery |
-| **AI meeting intelligence and CRM automation** | Automated transcription, summaries, decisions, and action-item synchronization | FastAPI, Azure OpenAI, object storage, Salesforce/CRM integrations |
-| **Citation-verified enterprise knowledge assistant** | Reduced inference latency by **40%** and API cost by **35%** | hybrid retrieval, reranking, caching, citations, evaluation |
-| **Conversational BI and analytics assistant** | Reduced recurring manual analysis by approximately **60%** | natural-language analytics, governed SQL/CSV tools, charts, FastAPI |
+| **[Agentic document and insurance-appeal engine](https://abuzar18.github.io/projects/insurance-appeal-agent/)** | Reduced complex drafting and review time by **60% to 70%** | graph workflows, human review, structured contracts, DOCX/PDF generation |
+| **[High-throughput AWS data pipeline](https://abuzar18.github.io/projects/serverless-matching-30x/)** | Reduced p50 processing latency from **126s to 4s** across **1.24M records** | Lambda, SQS, PostgreSQL, PgBouncer, indexing, failure recovery |
+| **[AI meeting intelligence and CRM automation](https://abuzar18.github.io/projects/meeting-intelligence-automation/)** | Automated transcription, summaries, decisions, and action-item synchronization | FastAPI, Azure OpenAI, object storage, Salesforce/CRM integrations |
+| **[Citation-verified enterprise knowledge assistants (25+)](https://abuzar18.github.io/projects/policy-rag-assistants/)** | Reduced inference latency by **40%** and API cost by **35%** | hybrid retrieval, reranking, caching, citations, evaluation |
+| **[Conversational BI and analytics assistant (SAM BOT)](https://abuzar18.github.io/projects/text-to-sql-bi-assistant/)** | Reduced recurring manual analysis by approximately **60%** | natural-language analytics, governed SQL/CSV tools, charts, FastAPI |
 | **Web-grounded executive intelligence** | Automated extraction and evidence-backed synthesis from unstructured sources | browser automation, structured extraction, orchestration, citation trails |
+| **AI profile enrichment with web verification** | Profile summaries for financial-services professionals, each claim checked against the web before release | LLM-as-judge prompt tuning, claim-level verification, freshness checks |
+| **LLM-as-judge chatbot evaluation (proof of concept)** | Chatbot quality measured across releases instead of spot-checked | YAML rubrics, strict judge schema, connectors for S3, a database, Salesforce and CloudWatch |
+| **Azure-to-AWS migration with an Amazon Bedrock agent** | Backend moved to AWS, plus an internal-docs assistant | FastAPI, API Gateway, Lambda, S3, Bedrock knowledge base, streaming responses |
 | **ETL monitoring and executive dashboard** | Unified operational data quality, pipeline health, and decision reporting | ETL validation, anomaly monitoring, KPI modeling, visualization |
 | **[Marketplace repricing engine](https://abuzar18.github.io/projects/marketplace-repricing-engine/)** (own store) | Keeps a live store's listing prices competitive with second-by-second rival checks | explicit pricing rules, adaptive write spacing, concurrency-safe state, 176 tests |
 | **Edge Wi-Fi human-activity recognition** | Built a non-wearable activity-recognition research prototype | PyTorch, recurrent neural networks, signal processing, Raspberry Pi |
