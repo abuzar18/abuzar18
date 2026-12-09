@@ -7,6 +7,10 @@ I build AI systems that have to work outside a demo. My work covers agent workfl
 [![Portfolio](https://img.shields.io/badge/Portfolio-View_live_site-17211D?logo=githubpages&logoColor=white)](https://abuzar18.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Abuzar_Zulfiqar-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abuzar-zulfiqar/)
 [![Upwork](https://img.shields.io/badge/Upwork-Profile-14A800?logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/abuzarz4)
+[![CV](https://img.shields.io/badge/CV-PDF-1F55A6)](https://abuzar18.github.io/assets/Abuzar-Zulfiqar-CV.pdf)
+[![DEV](https://img.shields.io/badge/DEV-abuzar18-0A0A0A?logo=devdotto&logoColor=white)](https://dev.to/abuzar18)
+[![Medium](https://img.shields.io/badge/Medium-Articles-000000?logo=medium&logoColor=white)](https://medium.com/@abuzarzulfiqar18)
+[![Hashnode](https://img.shields.io/badge/Hashnode-Blog-2962FF?logo=hashnode&logoColor=white)](https://abuzar18.hashnode.dev/)
 
 ## What I build
 
@@ -65,7 +69,7 @@ These are sanitized summaries of commercial and applied research work. The publi
 | **[Agentic document and insurance-appeal engine](https://abuzar18.github.io/projects/insurance-appeal-agent/)** | Reduced complex drafting and review time by **60% to 70%** | graph workflows, human review, structured contracts, DOCX/PDF generation |
 | **[High-throughput AWS data pipeline](https://abuzar18.github.io/projects/serverless-matching-30x/)** | Reduced p50 processing latency from **126s to 4s** across **1.24M records** | Lambda, SQS, PostgreSQL, PgBouncer, indexing, failure recovery |
 | **[AI meeting intelligence and CRM automation](https://abuzar18.github.io/projects/meeting-intelligence-automation/)** | Automated transcription, summaries, decisions, and action-item synchronization | FastAPI, Azure OpenAI, object storage, Salesforce/CRM integrations |
-| **[Citation-verified enterprise knowledge assistants (25+)](https://abuzar18.github.io/projects/policy-rag-assistants/)** | Reduced inference latency by **40%** and API cost by **35%** | hybrid retrieval, reranking, caching, citations, evaluation |
+| **[Citation-verified enterprise knowledge assistants (25+)](https://abuzar18.github.io/projects/policy-rag-assistants/)** | Reduced inference latency by **40%** and API cost by **35%** | automated ingestion and index sync, Pinecone, prompt routing, Redis caching, Kubernetes |
 | **[Conversational BI and analytics assistant (SAM BOT)](https://abuzar18.github.io/projects/text-to-sql-bi-assistant/)** | Reduced recurring manual analysis by approximately **60%** | natural-language analytics, governed SQL/CSV tools, charts, FastAPI |
 | **Web-grounded executive intelligence** | Automated extraction and evidence-backed synthesis from unstructured sources | browser automation, structured extraction, orchestration, citation trails |
 | **AI profile enrichment with web verification** | Profile summaries for financial-services professionals, each claim checked against the web before release | LLM-as-judge prompt tuning, claim-level verification, freshness checks |
